@@ -1,0 +1,8 @@
+nets/__pycache__/
+*.pyc
+
+datasets/
+
+checkpoints/
+weights/
+logs/
